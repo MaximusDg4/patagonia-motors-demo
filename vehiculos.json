@@ -1,0 +1,938 @@
+[
+  {
+    "id": 1,
+    "slug": "toyota-corolla-2022",
+    "marca": "Toyota",
+    "modelo": "Corolla",
+    "version": "XEI 2.0 CVT",
+    "anio": 2022,
+    "kilometraje": 42000,
+    "precio": 28500000,
+    "moneda": "ARS",
+    "combustible": "Nafta",
+    "transmision": "Automática",
+    "carroceria": "Autos",
+    "motor": "2.0",
+    "traccion": "Delantera",
+    "color": "Gris",
+    "puertas": 4,
+    "descripcion": "Unidad ficticia para demostración. Información, disponibilidad y precio ilustrativos.",
+    "equipamiento": [
+      "Aire acondicionado",
+      "Dirección asistida",
+      "Frenos ABS"
+    ],
+    "galeria": [
+      {
+        "src": "assets/img/vehiculos/corolla.jpg",
+        "etiqueta": "Toyota Corolla · Fotografía de referencia",
+        "ilustrativa": false,
+        "referencia": true
+      }
+    ],
+    "estado": "Disponible",
+    "fechaIngreso": "2026-11-28",
+    "destacado": true,
+    "oportunidad": false,
+    "categoria": "Sedán",
+    "condicion": "Usado",
+    "nuevoIngreso": true
+  },
+  {
+    "id": 2,
+    "slug": "ford-ranger-2021",
+    "marca": "Ford",
+    "modelo": "Ranger",
+    "version": "XLS 3.2 4x4 AT",
+    "anio": 2021,
+    "kilometraje": 76000,
+    "precio": 34500,
+    "moneda": "USD",
+    "combustible": "Diésel",
+    "transmision": "Automática",
+    "carroceria": "Camionetas",
+    "motor": "3.2",
+    "traccion": "4x4",
+    "color": "Gris",
+    "puertas": 4,
+    "descripcion": "Unidad ficticia para demostración. Información, disponibilidad y precio ilustrativos.",
+    "equipamiento": [
+      "Aire acondicionado",
+      "Dirección asistida",
+      "Frenos ABS"
+    ],
+    "galeria": [
+      {
+        "src": "assets/img/vehiculos/ranger.jpg",
+        "etiqueta": "Ford Ranger · Fotografía de referencia",
+        "ilustrativa": false,
+        "referencia": true
+      }
+    ],
+    "estado": "Disponible",
+    "fechaIngreso": "2026-11-27",
+    "destacado": true,
+    "oportunidad": false,
+    "categoria": "Pick-up",
+    "condicion": "Usado",
+    "nuevoIngreso": true
+  },
+  {
+    "id": 3,
+    "slug": "volkswagen-taos-2023",
+    "marca": "Volkswagen",
+    "modelo": "Taos",
+    "version": "Comfortline 250 TSI AT",
+    "anio": 2023,
+    "kilometraje": 28500,
+    "precio": 35500000,
+    "moneda": "ARS",
+    "combustible": "Nafta",
+    "transmision": "Automática",
+    "carroceria": "SUV",
+    "motor": "1.4 turbo",
+    "traccion": "Delantera",
+    "color": "Gris",
+    "puertas": 5,
+    "descripcion": "Unidad ficticia para demostración. Información, disponibilidad y precio ilustrativos.",
+    "equipamiento": [
+      "Aire acondicionado",
+      "Dirección asistida",
+      "Frenos ABS"
+    ],
+    "galeria": [
+      {
+        "src": "assets/img/vehiculos/taos.jpg",
+        "etiqueta": "Volkswagen Taos · Fotografía de referencia",
+        "ilustrativa": false,
+        "referencia": true
+      }
+    ],
+    "estado": "Disponible",
+    "fechaIngreso": "2026-11-26",
+    "destacado": true,
+    "oportunidad": false,
+    "categoria": "SUV",
+    "condicion": "Usado",
+    "nuevoIngreso": true
+  },
+  {
+    "id": 4,
+    "slug": "chevrolet-cruze-2021",
+    "marca": "Chevrolet",
+    "modelo": "Cruze",
+    "version": "LT 1.4 Turbo MT",
+    "anio": 2021,
+    "kilometraje": 58000,
+    "precio": 22500000,
+    "moneda": "ARS",
+    "combustible": "Nafta",
+    "transmision": "Manual",
+    "carroceria": "Autos",
+    "motor": "1.4 turbo",
+    "traccion": "Delantera",
+    "color": "Gris",
+    "puertas": 4,
+    "descripcion": "Unidad ficticia para demostración. Información, disponibilidad y precio ilustrativos.",
+    "equipamiento": [
+      "Aire acondicionado",
+      "Dirección asistida",
+      "Frenos ABS"
+    ],
+    "galeria": [
+      {
+        "src": "assets/img/vehiculos/cruze.jpg",
+        "etiqueta": "Chevrolet Cruze · Fotografía de referencia",
+        "ilustrativa": false,
+        "referencia": true
+      }
+    ],
+    "estado": "Disponible",
+    "fechaIngreso": "2026-11-25",
+    "destacado": false,
+    "oportunidad": true,
+    "categoria": "Sedán",
+    "condicion": "Usado",
+    "nuevoIngreso": true
+  },
+  {
+    "id": 5,
+    "slug": "renault-kangoo-2022",
+    "marca": "Renault",
+    "modelo": "Kangoo",
+    "version": "Express Confort 1.6 SCe",
+    "anio": 2022,
+    "kilometraje": 63000,
+    "precio": 19800000,
+    "moneda": "ARS",
+    "combustible": "Nafta",
+    "transmision": "Manual",
+    "carroceria": "Utilitarios",
+    "motor": "1.6",
+    "traccion": "Delantera",
+    "color": "Gris",
+    "puertas": 5,
+    "descripcion": "Unidad ficticia para demostración. Información, disponibilidad y precio ilustrativos.",
+    "equipamiento": [
+      "Aire acondicionado",
+      "Dirección asistida",
+      "Frenos ABS"
+    ],
+    "galeria": [
+      {
+        "src": "assets/img/vehiculos/kangoo.jpg",
+        "etiqueta": "Renault Kangoo · Fotografía de referencia",
+        "ilustrativa": false,
+        "referencia": true
+      }
+    ],
+    "estado": "Disponible",
+    "fechaIngreso": "2026-11-24",
+    "destacado": false,
+    "oportunidad": false,
+    "categoria": "Utilitario",
+    "condicion": "Usado",
+    "nuevoIngreso": true
+  },
+  {
+    "id": 6,
+    "slug": "jeep-renegade-2021",
+    "marca": "Jeep",
+    "modelo": "Renegade",
+    "version": "Sport 1.8 AT",
+    "anio": 2021,
+    "kilometraje": 54000,
+    "precio": 24900000,
+    "moneda": "ARS",
+    "combustible": "Nafta",
+    "transmision": "Automática",
+    "carroceria": "SUV",
+    "motor": "1.8",
+    "traccion": "Delantera",
+    "color": "Gris",
+    "puertas": 4,
+    "descripcion": "Unidad ficticia para demostración. Información, disponibilidad y precio ilustrativos.",
+    "equipamiento": [
+      "Aire acondicionado",
+      "Dirección asistida",
+      "Frenos ABS"
+    ],
+    "galeria": [
+      {
+        "src": "assets/img/vehiculos/renegade.jpg",
+        "etiqueta": "Jeep Renegade · Fotografía de referencia",
+        "ilustrativa": false,
+        "referencia": true
+      }
+    ],
+    "estado": "Reservado",
+    "fechaIngreso": "2026-11-23",
+    "destacado": false,
+    "oportunidad": false,
+    "categoria": "SUV",
+    "condicion": "Usado",
+    "nuevoIngreso": true
+  },
+  {
+    "id": 7,
+    "slug": "fiat-cronos-2023",
+    "marca": "Fiat",
+    "modelo": "Cronos",
+    "version": "Drive 1.3 MT",
+    "anio": 2023,
+    "kilometraje": 31000,
+    "precio": 18500000,
+    "moneda": "ARS",
+    "combustible": "Nafta",
+    "transmision": "Manual",
+    "carroceria": "Autos",
+    "motor": "1.3",
+    "traccion": "Delantera",
+    "color": "Gris",
+    "puertas": 4,
+    "descripcion": "Unidad ficticia para demostración. Información, disponibilidad y precio ilustrativos.",
+    "equipamiento": [
+      "Aire acondicionado",
+      "Dirección asistida",
+      "Frenos ABS"
+    ],
+    "galeria": [
+      {
+        "src": "assets/img/vehiculos/cronos.jpg",
+        "etiqueta": "Fiat Cronos · Fotografía de referencia",
+        "ilustrativa": false,
+        "referencia": true
+      }
+    ],
+    "estado": "Disponible",
+    "fechaIngreso": "2026-11-22",
+    "destacado": false,
+    "oportunidad": true,
+    "categoria": "Sedán",
+    "condicion": "Usado",
+    "nuevoIngreso": false
+  },
+  {
+    "id": 8,
+    "slug": "peugeot-208-2022",
+    "marca": "Peugeot",
+    "modelo": "208",
+    "version": "Active 1.6 MT",
+    "anio": 2022,
+    "kilometraje": 39000,
+    "precio": 20900000,
+    "moneda": "ARS",
+    "combustible": "Nafta",
+    "transmision": "Manual",
+    "carroceria": "Autos",
+    "motor": "1.6",
+    "traccion": "Delantera",
+    "color": "Gris",
+    "puertas": 5,
+    "descripcion": "Unidad ficticia para demostración. Información, disponibilidad y precio ilustrativos.",
+    "equipamiento": [
+      "Aire acondicionado",
+      "Dirección asistida",
+      "Frenos ABS"
+    ],
+    "galeria": [
+      {
+        "src": "assets/img/vehiculos/208.jpg",
+        "etiqueta": "Peugeot 208 · Fotografía de referencia",
+        "ilustrativa": false,
+        "referencia": true
+      }
+    ],
+    "estado": "Disponible",
+    "fechaIngreso": "2026-11-21",
+    "destacado": false,
+    "oportunidad": false,
+    "categoria": "Hatchback",
+    "condicion": "Usado",
+    "nuevoIngreso": false
+  },
+  {
+    "id": 9,
+    "slug": "nissan-frontier-2022",
+    "marca": "Nissan",
+    "modelo": "Frontier",
+    "version": "LE 2.3 biturbo 4x4 AT",
+    "anio": 2022,
+    "kilometraje": 68000,
+    "precio": 36900,
+    "moneda": "USD",
+    "combustible": "Diésel",
+    "transmision": "Automática",
+    "carroceria": "Camionetas",
+    "motor": "2.3 biturbo",
+    "traccion": "4x4",
+    "color": "Gris",
+    "puertas": 4,
+    "descripcion": "Unidad ficticia para demostración. Información, disponibilidad y precio ilustrativos.",
+    "equipamiento": [
+      "Aire acondicionado",
+      "Dirección asistida",
+      "Frenos ABS"
+    ],
+    "galeria": [
+      {
+        "src": "assets/img/vehiculos/frontier.jpg",
+        "etiqueta": "Nissan Frontier · Fotografía de referencia",
+        "ilustrativa": false,
+        "referencia": true
+      }
+    ],
+    "estado": "Disponible",
+    "fechaIngreso": "2026-11-20",
+    "destacado": false,
+    "oportunidad": false,
+    "categoria": "Pick-up",
+    "condicion": "Usado",
+    "nuevoIngreso": false
+  },
+  {
+    "id": 10,
+    "slug": "honda-hr-v-2020",
+    "marca": "Honda",
+    "modelo": "HR-V",
+    "version": "EX 1.8 CVT",
+    "anio": 2020,
+    "kilometraje": 71000,
+    "precio": 23800,
+    "moneda": "USD",
+    "combustible": "Nafta",
+    "transmision": "Automática",
+    "carroceria": "SUV",
+    "motor": "1.8",
+    "traccion": "Delantera",
+    "color": "Gris",
+    "puertas": 5,
+    "descripcion": "Unidad ficticia para demostración. Información, disponibilidad y precio ilustrativos.",
+    "equipamiento": [
+      "Aire acondicionado",
+      "Dirección asistida",
+      "Frenos ABS"
+    ],
+    "galeria": [
+      {
+        "src": "assets/img/vehiculos/hrv.jpg",
+        "etiqueta": "Honda HR-V · Fotografía de referencia",
+        "ilustrativa": false,
+        "referencia": true
+      }
+    ],
+    "estado": "Disponible",
+    "fechaIngreso": "2026-11-19",
+    "destacado": false,
+    "oportunidad": false,
+    "categoria": "SUV",
+    "condicion": "Usado",
+    "nuevoIngreso": false
+  },
+  {
+    "id": 11,
+    "slug": "toyota-hilux-2021",
+    "marca": "Toyota",
+    "modelo": "Hilux",
+    "version": "SR 2.8 4x4 MT",
+    "anio": 2021,
+    "kilometraje": 89000,
+    "precio": 35900,
+    "moneda": "USD",
+    "combustible": "Diésel",
+    "transmision": "Manual",
+    "carroceria": "Camionetas",
+    "motor": "2.8",
+    "traccion": "4x4",
+    "color": "Gris",
+    "puertas": 4,
+    "descripcion": "Unidad ficticia para demostración. Información, disponibilidad y precio ilustrativos.",
+    "equipamiento": [
+      "Aire acondicionado",
+      "Dirección asistida",
+      "Frenos ABS"
+    ],
+    "galeria": [
+      {
+        "src": "assets/img/vehiculos/hilux.jpg",
+        "etiqueta": "Toyota Hilux · Fotografía de referencia",
+        "ilustrativa": false,
+        "referencia": true
+      }
+    ],
+    "estado": "Disponible",
+    "fechaIngreso": "2026-11-18",
+    "destacado": false,
+    "oportunidad": false,
+    "categoria": "Pick-up",
+    "condicion": "Usado",
+    "nuevoIngreso": false
+  },
+  {
+    "id": 12,
+    "slug": "volkswagen-saveiro-2022",
+    "marca": "Volkswagen",
+    "modelo": "Saveiro",
+    "version": "Trendline 1.6 cabina simple",
+    "anio": 2022,
+    "kilometraje": 48000,
+    "precio": 19900000,
+    "moneda": "ARS",
+    "combustible": "Nafta",
+    "transmision": "Manual",
+    "carroceria": "Utilitarios",
+    "motor": "1.6",
+    "traccion": "Delantera",
+    "color": "Gris",
+    "puertas": 2,
+    "descripcion": "Unidad ficticia para demostración. Información, disponibilidad y precio ilustrativos.",
+    "equipamiento": [
+      "Aire acondicionado",
+      "Dirección asistida",
+      "Frenos ABS"
+    ],
+    "galeria": [
+      {
+        "src": "assets/img/vehiculos/saveiro.jpg",
+        "etiqueta": "Volkswagen Saveiro · Fotografía de referencia",
+        "ilustrativa": false,
+        "referencia": true
+      }
+    ],
+    "estado": "Disponible",
+    "fechaIngreso": "2026-11-17",
+    "destacado": false,
+    "oportunidad": false,
+    "categoria": "Pick-up",
+    "condicion": "Usado",
+    "nuevoIngreso": false
+  },
+  {
+    "id": 13,
+    "slug": "toyota-corolla-2022-13",
+    "marca": "Toyota",
+    "modelo": "Corolla",
+    "version": "SEG 1.8 HEV e-CVT",
+    "anio": 2022,
+    "kilometraje": 38000,
+    "precio": 34900000,
+    "moneda": "ARS",
+    "combustible": "Híbrido",
+    "transmision": "Automática",
+    "categoria": "Sedán",
+    "carroceria": "Autos",
+    "motor": "1.8 híbrido",
+    "traccion": "Delantera",
+    "puertas": 4,
+    "color": "Blanco",
+    "condicion": "Usado",
+    "descripcion": "Unidad y precio ficticios para demostración. Imagen ilustrativa. No constituye una oferta real.",
+    "equipamiento": [
+      "Aire acondicionado",
+      "Frenos ABS",
+      "Dirección asistida"
+    ],
+    "galeria": [
+      {
+        "src": "assets/img/vehiculos/corolla.jpg",
+        "etiqueta": "Toyota Corolla · Fotografía de referencia",
+        "ilustrativa": false,
+        "referencia": true
+      }
+    ],
+    "estado": "Disponible",
+    "fechaIngreso": "2026-11-15",
+    "destacado": true,
+    "oportunidad": false,
+    "nuevoIngreso": false
+  },
+  {
+    "id": 14,
+    "slug": "nissan-leaf-2020-14",
+    "marca": "Nissan",
+    "modelo": "Leaf",
+    "version": "Tekna 40 kWh",
+    "anio": 2020,
+    "kilometraje": 29000,
+    "precio": 27900,
+    "moneda": "USD",
+    "combustible": "Eléctrico",
+    "transmision": "Automática",
+    "categoria": "Hatchback",
+    "carroceria": "Autos",
+    "motor": "Eléctrico 110 kW",
+    "traccion": "Delantera",
+    "puertas": 5,
+    "color": "Gris",
+    "condicion": "Usado",
+    "descripcion": "Unidad y precio ficticios para demostración. Imagen ilustrativa. No constituye una oferta real.",
+    "equipamiento": [
+      "Climatizador",
+      "Frenos ABS",
+      "Cámara de retroceso"
+    ],
+    "galeria": [
+      {
+        "src": "assets/img/vehiculos/leaf.jpg",
+        "etiqueta": "Nissan Leaf · Fotografía de referencia",
+        "ilustrativa": false,
+        "referencia": true
+      }
+    ],
+    "estado": "Disponible",
+    "fechaIngreso": "2026-11-14",
+    "destacado": false,
+    "oportunidad": false,
+    "nuevoIngreso": false
+  },
+  {
+    "id": 15,
+    "slug": "renault-logan-2019-15",
+    "marca": "Renault",
+    "modelo": "Logan",
+    "version": "Life 1.6 con equipo GNC",
+    "anio": 2019,
+    "kilometraje": 104000,
+    "precio": 14500000,
+    "moneda": "ARS",
+    "combustible": "GNC",
+    "transmision": "Manual",
+    "categoria": "Sedán",
+    "carroceria": "Autos",
+    "motor": "1.6",
+    "traccion": "Delantera",
+    "puertas": 4,
+    "color": "Negro",
+    "condicion": "Usado",
+    "descripcion": "Unidad y precio ficticios para demostración. Imagen ilustrativa. No constituye una oferta real.",
+    "equipamiento": [
+      "Aire acondicionado",
+      "Frenos ABS",
+      "Dirección asistida"
+    ],
+    "galeria": [
+      {
+        "src": "assets/img/vehiculos/logan.jpg",
+        "etiqueta": "Renault Logan · Fotografía de referencia",
+        "ilustrativa": false,
+        "referencia": true
+      }
+    ],
+    "estado": "Disponible",
+    "fechaIngreso": "2026-11-13",
+    "destacado": false,
+    "oportunidad": true,
+    "nuevoIngreso": false
+  },
+  {
+    "id": 16,
+    "slug": "ford-ecosport-2020-16",
+    "marca": "Ford",
+    "modelo": "EcoSport",
+    "version": "Titanium 1.5 AT",
+    "anio": 2020,
+    "kilometraje": 68000,
+    "precio": 21800000,
+    "moneda": "ARS",
+    "combustible": "Nafta",
+    "transmision": "Automática",
+    "categoria": "SUV",
+    "carroceria": "SUV",
+    "motor": "1.5",
+    "traccion": "Delantera",
+    "puertas": 5,
+    "color": "Rojo",
+    "condicion": "Usado",
+    "descripcion": "Unidad y precio ficticios para demostración. Imagen ilustrativa. No constituye una oferta real.",
+    "equipamiento": [
+      "Aire acondicionado",
+      "Frenos ABS",
+      "Dirección asistida"
+    ],
+    "galeria": [
+      {
+        "src": "assets/img/vehiculos/ecosport.jpg",
+        "etiqueta": "Ford EcoSport · Fotografía de referencia",
+        "ilustrativa": false,
+        "referencia": true
+      }
+    ],
+    "estado": "Reservado",
+    "fechaIngreso": "2026-11-12",
+    "destacado": false,
+    "oportunidad": false,
+    "nuevoIngreso": false
+  },
+  {
+    "id": 17,
+    "slug": "volkswagen-amarok-2021-17",
+    "marca": "Volkswagen",
+    "modelo": "Amarok",
+    "version": "Highline V6 3.0 4Motion AT",
+    "anio": 2021,
+    "kilometraje": 92000,
+    "precio": 38900,
+    "moneda": "USD",
+    "combustible": "Diésel",
+    "transmision": "Automática",
+    "categoria": "Pick-up",
+    "carroceria": "Camionetas",
+    "motor": "3.0 V6 turbo",
+    "traccion": "AWD",
+    "puertas": 4,
+    "color": "Blanco",
+    "condicion": "Usado",
+    "descripcion": "Unidad y precio ficticios para demostración. Imagen ilustrativa. No constituye una oferta real.",
+    "equipamiento": [
+      "Aire acondicionado",
+      "Frenos ABS",
+      "Dirección asistida"
+    ],
+    "galeria": [
+      {
+        "src": "assets/img/vehiculos/amarok.jpg",
+        "etiqueta": "Volkswagen Amarok · Fotografía de referencia",
+        "ilustrativa": false,
+        "referencia": true
+      }
+    ],
+    "estado": "Disponible",
+    "fechaIngreso": "2026-11-11",
+    "destacado": true,
+    "oportunidad": false,
+    "nuevoIngreso": false
+  },
+  {
+    "id": 18,
+    "slug": "chevrolet-onix-2022-18",
+    "marca": "Chevrolet",
+    "modelo": "Onix",
+    "version": "LT 1.2 MT",
+    "anio": 2022,
+    "kilometraje": 46000,
+    "precio": 19600000,
+    "moneda": "ARS",
+    "combustible": "Nafta",
+    "transmision": "Manual",
+    "categoria": "Hatchback",
+    "carroceria": "Autos",
+    "motor": "1.2",
+    "traccion": "Delantera",
+    "puertas": 5,
+    "color": "Gris",
+    "condicion": "Usado",
+    "descripcion": "Unidad y precio ficticios para demostración. Imagen ilustrativa. No constituye una oferta real.",
+    "equipamiento": [
+      "Aire acondicionado",
+      "Frenos ABS",
+      "Dirección asistida"
+    ],
+    "galeria": [
+      {
+        "src": "assets/img/vehiculos/onix.jpg",
+        "etiqueta": "Chevrolet Onix · Fotografía de referencia",
+        "ilustrativa": false,
+        "referencia": true
+      }
+    ],
+    "estado": "Disponible",
+    "fechaIngreso": "2026-11-10",
+    "destacado": false,
+    "oportunidad": true,
+    "nuevoIngreso": false
+  },
+  {
+    "id": 19,
+    "slug": "fiat-cronos-2024-19",
+    "marca": "Fiat",
+    "modelo": "Cronos",
+    "version": "Drive 1.3 MT",
+    "anio": 2024,
+    "kilometraje": 0,
+    "precio": 24500000,
+    "moneda": "ARS",
+    "combustible": "Nafta",
+    "transmision": "Manual",
+    "categoria": "Sedán",
+    "carroceria": "Autos",
+    "motor": "1.3",
+    "traccion": "Delantera",
+    "puertas": 4,
+    "color": "Negro",
+    "condicion": "0 km",
+    "descripcion": "Unidad y precio ficticios para demostración. Imagen ilustrativa. No constituye una oferta real.",
+    "equipamiento": [
+      "Aire acondicionado",
+      "Frenos ABS",
+      "Dirección asistida"
+    ],
+    "galeria": [
+      {
+        "src": "assets/img/vehiculos/cronos-2024.jpg",
+        "etiqueta": "Fiat Cronos · Fotografía de referencia",
+        "ilustrativa": false,
+        "referencia": true
+      }
+    ],
+    "estado": "Disponible",
+    "fechaIngreso": "2026-11-09",
+    "destacado": false,
+    "oportunidad": false,
+    "nuevoIngreso": false
+  },
+  {
+    "id": 20,
+    "slug": "peugeot-partner-2021-20",
+    "marca": "Peugeot",
+    "modelo": "Partner",
+    "version": "Confort 1.6 HDi",
+    "anio": 2021,
+    "kilometraje": 87000,
+    "precio": 18900000,
+    "moneda": "ARS",
+    "combustible": "Diésel",
+    "transmision": "Manual",
+    "categoria": "Utilitario",
+    "carroceria": "Utilitarios",
+    "motor": "1.6 turbo",
+    "traccion": "Delantera",
+    "puertas": 4,
+    "color": "Rojo",
+    "condicion": "Usado",
+    "descripcion": "Unidad y precio ficticios para demostración. Imagen ilustrativa. No constituye una oferta real.",
+    "equipamiento": [
+      "Aire acondicionado",
+      "Frenos ABS",
+      "Dirección asistida"
+    ],
+    "galeria": [
+      {
+        "src": "assets/img/vehiculos/partner.jpg",
+        "etiqueta": "Peugeot Partner · Fotografía de referencia",
+        "ilustrativa": false,
+        "referencia": true
+      }
+    ],
+    "estado": "Disponible",
+    "fechaIngreso": "2026-09-08",
+    "destacado": false,
+    "oportunidad": false,
+    "nuevoIngreso": false
+  },
+  {
+    "id": 21,
+    "slug": "honda-civic-2018-21",
+    "marca": "Honda",
+    "modelo": "Civic",
+    "version": "EXL 2.0 CVT",
+    "anio": 2018,
+    "kilometraje": 95000,
+    "precio": 22500,
+    "moneda": "USD",
+    "combustible": "Nafta",
+    "transmision": "Automática",
+    "categoria": "Sedán",
+    "carroceria": "Autos",
+    "motor": "2.0",
+    "traccion": "Delantera",
+    "puertas": 4,
+    "color": "Blanco",
+    "condicion": "Usado",
+    "descripcion": "Unidad y precio ficticios para demostración. Imagen ilustrativa. No constituye una oferta real.",
+    "equipamiento": [
+      "Aire acondicionado",
+      "Frenos ABS",
+      "Dirección asistida"
+    ],
+    "galeria": [
+      {
+        "src": "assets/img/vehiculos/civic.jpg",
+        "etiqueta": "Honda Civic · Fotografía de referencia",
+        "ilustrativa": false,
+        "referencia": true
+      }
+    ],
+    "estado": "Reservado",
+    "fechaIngreso": "2026-09-07",
+    "destacado": false,
+    "oportunidad": false,
+    "nuevoIngreso": false
+  },
+  {
+    "id": 22,
+    "slug": "jeep-compass-2020-22",
+    "marca": "Jeep",
+    "modelo": "Compass",
+    "version": "Longitude 2.4 AT6",
+    "anio": 2020,
+    "kilometraje": 61000,
+    "precio": 28900,
+    "moneda": "USD",
+    "combustible": "Nafta",
+    "transmision": "Automática",
+    "categoria": "SUV",
+    "carroceria": "SUV",
+    "motor": "2.4",
+    "traccion": "Delantera",
+    "puertas": 5,
+    "color": "Gris",
+    "condicion": "Usado",
+    "descripcion": "Unidad y precio ficticios para demostración. Imagen ilustrativa. No constituye una oferta real.",
+    "equipamiento": [
+      "Aire acondicionado",
+      "Frenos ABS",
+      "Dirección asistida"
+    ],
+    "galeria": [
+      {
+        "src": "assets/img/vehiculos/compass.jpg",
+        "etiqueta": "Jeep Compass · Fotografía de referencia",
+        "ilustrativa": false,
+        "referencia": true
+      }
+    ],
+    "estado": "Disponible",
+    "fechaIngreso": "2026-09-06",
+    "destacado": false,
+    "oportunidad": false,
+    "nuevoIngreso": false
+  },
+  {
+    "id": 23,
+    "slug": "ford-ranger-2020-23",
+    "marca": "Ford",
+    "modelo": "Ranger",
+    "version": "XL 2.2 4x2 MT",
+    "anio": 2020,
+    "kilometraje": 115000,
+    "precio": 26800000,
+    "moneda": "ARS",
+    "combustible": "Diésel",
+    "transmision": "Manual",
+    "categoria": "Pick-up",
+    "carroceria": "Camionetas",
+    "motor": "2.2 turbo",
+    "traccion": "Trasera",
+    "puertas": 4,
+    "color": "Negro",
+    "condicion": "Usado",
+    "descripcion": "Unidad y precio ficticios para demostración. Imagen ilustrativa. No constituye una oferta real.",
+    "equipamiento": [
+      "Aire acondicionado",
+      "Frenos ABS",
+      "Dirección asistida"
+    ],
+    "galeria": [
+      {
+        "src": "assets/img/vehiculos/ranger.jpg",
+        "etiqueta": "Ford Ranger · Fotografía de referencia",
+        "ilustrativa": false,
+        "referencia": true
+      }
+    ],
+    "estado": "Disponible",
+    "fechaIngreso": "2026-09-05",
+    "destacado": false,
+    "oportunidad": false,
+    "nuevoIngreso": false
+  },
+  {
+    "id": 24,
+    "slug": "toyota-yaris-2023-24",
+    "marca": "Toyota",
+    "modelo": "Yaris",
+    "version": "XS 1.5 CVT",
+    "anio": 2023,
+    "kilometraje": 26000,
+    "precio": null,
+    "moneda": "ARS",
+    "combustible": "Nafta",
+    "transmision": "Automática",
+    "categoria": "Hatchback",
+    "carroceria": "Autos",
+    "motor": "1.5",
+    "traccion": "Delantera",
+    "puertas": 5,
+    "color": "Rojo",
+    "condicion": "Usado",
+    "descripcion": "Unidad y precio ficticios para demostración. Imagen ilustrativa. No constituye una oferta real.",
+    "equipamiento": [
+      "Aire acondicionado",
+      "Frenos ABS",
+      "Dirección asistida"
+    ],
+    "galeria": [
+      {
+        "src": "assets/img/vehiculos/yaris.jpg",
+        "etiqueta": "Toyota Yaris · Fotografía de referencia",
+        "ilustrativa": false,
+        "referencia": true
+      }
+    ],
+    "estado": "Disponible",
+    "fechaIngreso": "2026-09-04",
+    "destacado": false,
+    "oportunidad": false,
+    "nuevoIngreso": false
+  }
+]

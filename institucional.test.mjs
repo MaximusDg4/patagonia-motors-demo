@@ -1,0 +1,12 @@
+import assert from 'node:assert/strict';
+import {opportunities,offerDetails,validVisitDate,localDate,phoneValid,contactReasons} from '../js/institucional-modelo.js';
+import {questions} from '../js/faq.js';
+const v={id:1,estado:'Disponible',oportunidad:true,precio:80,moneda:'ARS'};
+assert.deepEqual(opportunities([v,{...v,id:2,oportunidad:false},{...v,id:3,estado:'Vendido'},{...v,id:4,oculto:true}]),[v]);
+assert.deepEqual(offerDetails(v),{previous:null,discount:null});
+assert.deepEqual(offerDetails({...v,precioAnterior:100}),{previous:100,discount:null});
+assert.deepEqual(offerDetails({...v,precioAnterior:100,descuento:20}),{previous:100,discount:20});
+assert.equal(offerDetails({...v,precioAnterior:50,descuento:20}).discount,null);
+assert.equal(validVisitDate('2026-02-29','2026-02-01'),false);assert.equal(validVisitDate('2028-02-29','2028-02-01'),true);assert.equal(validVisitDate('2026-11-28','2026-11-29'),false);assert.equal(validVisitDate('2026-11-29','2026-11-29'),true);assert.equal(validVisitDate('bad'),false);assert.equal(localDate(new Date(2026,0,2,12)),'2026-01-02');
+assert.ok(phoneValid('+54 9 1123456789'));assert.equal(phoneValid('abcdefgh'),false);assert.equal(phoneValid('123'),false);assert.equal(contactReasons.length,7);assert.equal(questions.length,8);
+console.log('Institucional: oportunidades publicadas, descuentos explícitos, fechas locales y visitas, teléfonos, motivos y FAQ: OK');
