@@ -1,0 +1,28 @@
+{
+  "marcas": {
+    "Toyota": ["Corolla", "Etios", "Hilux", "Yaris", "Corolla Cross", "SW4"],
+    "Ford": ["Fiesta", "Focus", "Ka", "EcoSport", "Ranger", "Territory"],
+    "Volkswagen": ["Gol", "Polo", "Golf", "Vento", "Voyage", "Surán", "Saveiro", "Amarok", "Taos", "T-Cross", "Nivus"],
+    "Chevrolet": ["Corsa", "Classic", "Agile", "Onix", "Prisma", "Cruze", "Tracker", "S10", "Spin"],
+    "Renault": ["Clio", "Sandero", "Logan", "Kangoo", "Duster", "Captur", "Fluence", "Oroch", "Kwid"],
+    "Fiat": ["Palio", "Siena", "Uno", "Cronos", "Argo", "Toro", "Strada", "Pulse", "Fiorino"],
+    "Peugeot": ["206", "207", "208", "2008", "307", "308", "408", "Partner", "3008"],
+    "Citroën": ["C3", "C3 Aircross", "C4", "C4 Lounge", "Berlingo"],
+    "Nissan": ["March", "Versa", "Sentra", "Kicks", "Frontier", "Leaf", "X-Trail"],
+    "Honda": ["Fit", "City", "Civic", "Accord", "HR-V", "CR-V"],
+    "Jeep": ["Renegade", "Compass", "Commander", "Cherokee", "Wrangler"],
+    "Hyundai": ["HB20", "i10", "i20", "i30", "Tucson", "Creta", "Santa Fe"],
+    "Kia": ["Picanto", "Rio", "Cerato", "Sportage", "Sorento"],
+    "Mercedes-Benz": ["Clase A", "Clase B", "Clase C", "GLA", "Sprinter"],
+    "BMW": ["Serie 1", "Serie 3", "Serie 5", "X1", "X3"],
+    "Audi": ["A1", "A3", "A4", "Q3", "Q5"],
+    "Chery": ["Tiggo", "Tiggo 2", "Tiggo 4", "Tiggo 7"],
+    "Suzuki": ["Fun", "Swift", "Vitara", "Jimny"],
+    "Mitsubishi": ["L200", "Outlander", "Montero"]
+  },
+  "carrocerias": ["Hatchback", "Sedán", "SUV", "Pick-up", "Utilitario", "Rural", "Coupé", "Otra"],
+  "combustibles": ["Nafta", "Diésel", "GNC", "Nafta/GNC", "Híbrido", "Eléctrico", "Otro"],
+  "transmisiones": ["Manual", "Automática", "Otra"],
+  "estados": ["Excelente", "Muy bueno", "Bueno", "Regular", "Requiere reparaciones", "A consultar"],
+  "provincias": ["Buenos Aires", "Ciudad Autónoma de Buenos Aires", "Catamarca", "Chaco", "Chubut", "Córdoba", "Corrientes", "Entre Ríos", "Formosa", "Jujuy", "La Pampa", "La Rioja", "Mendoza", "Misiones", "Neuquén", "Río Negro", "Salta", "San Juan", "San Luis", "Santa Cruz", "Santa Fe", "Santiago del Estero", "Tierra del Fuego", "Tucumán"]
+}

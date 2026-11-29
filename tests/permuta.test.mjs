@@ -1,0 +1,16 @@
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import {tradeCalculation,financeTradeParams,tradeEligible,photoError,photoSignature,PHOTO_BYTES} from '../js/permuta-modelo.js';
+import {calculate} from '../js/financiacion-modelo.js';
+const args={price:35000000,value:18000000,cash:5000000,currency:'ARS',targetCurrency:'ARS'};
+const s=tradeCalculation(args);assert.equal(s.difference,17000000);assert.equal(s.balance,12000000);assert.equal(s.favor,0);
+const favor=tradeCalculation({...args,value:40000000,cash:0});assert.equal(favor.favor,5000000);assert.equal(favor.balance,0);
+assert.equal(tradeCalculation({...args,value:35000000,cash:0}).balance,0);
+assert.equal(tradeCalculation({...args,price:.3,value:.1,cash:.2}).balance,0);
+for(const change of [{cash:-1},{value:-1},{cash:18000000},{value:NaN},{price:null},{price:0},{currency:'USD'},{value:40000000,cash:1}])assert.throws(()=>tradeCalculation({...args,...change}));
+const p=financeTradeParams(1,s);const f=calculate({price:35000000,cash:Number(p.get('anticipo')),trade:Number(p.get('usado')),annual:0,months:12});assert.equal(f.principal,Number(p.get('saldo')));assert.equal(f.payment,1000000);assert.deepEqual([...p.keys()],['vehiculo','usado','anticipo','saldo']);
+const data=JSON.parse(fs.readFileSync('data/vehiculos.json'));for(const estado of ['Oculto','Vendido'])assert.equal(tradeEligible({...data[0],estado}),false);assert.equal(tradeEligible({...data[0],estado:'Reservado'}),true);assert.equal(tradeEligible({...data[0],oculto:true}),false);
+const file={name:'auto.jpg',type:'image/jpeg',size:200};assert.equal(photoError(file,0),'');assert.ok(photoError(file,6));assert.ok(photoError({...file,size:PHOTO_BYTES+1},0));assert.ok(photoError({...file,name:'dibujo.svg',type:'image/svg+xml'},0));assert.ok(photoError({...file,size:0},0));
+assert.equal(photoSignature(fs.readFileSync('assets/img/vehiculos/corolla.jpg').subarray(0,12),'image/jpeg'),true);assert.equal(photoSignature(new TextEncoder().encode('<svg></svg>'),'image/jpeg'),false);assert.equal(photoSignature(new Uint8Array([137,80,78,71,13,10,26,10]),'image/png'),true);assert.equal(photoSignature(new TextEncoder().encode('RIFF0000WEBP'),'image/webp'),true);
+const options=JSON.parse(fs.readFileSync('data/opciones-tasacion.json'));assert.ok(options.marcas.Toyota.includes('Etios'));assert.equal(options.provincias.length,24);
+console.log('Permutas: diferencias, saldo a favor, efectivo, monedas, URL a financiación sin doble descuento, elegibilidad y límites de fotos: OK');
